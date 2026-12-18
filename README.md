@@ -1,16 +1,16 @@
-## Hi there 👋
+<img src="./header.svg" width="100%" alt="Bavly Ikladious — Applied AI, computer vision and forecasting">
 
-<!--
-**xIKLADIOUSx/xIKLADIOUSx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I started in **Oracle ERP** learning how spare parts move from purchase orders to the workshop. Now, as a **Data & AI Trainee at GB Corp**, I work on questions that come up along the way.
 
-Here are some ideas to get you started:
+- **Forecasting** · How many parts should we stock when demand is sporadic?
+- **Computer vision** · How long did a vehicle wait before a service bay opened up?
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Bavly Research Agent ↗](https://github.com/xIKLADIOUSx/bavly-research-agent)
+
+My Python app turns a question into a downloadable report with numbered sources. A supervisor splits the question into smaller tasks, researchers collect evidence, and a writer brings their findings together.
+
+**What happens when a search fails?** The app flags gaps, checks citation IDs against retrieved sources, and stops if no evidence remains.
+
+`Python` `LangGraph` `FastAPI` `Streamlit` `Tavily` `MCP`
+
+[Connect on LinkedIn](https://www.linkedin.com/in/bavly-ikladious/) &nbsp; · &nbsp; [Explore my repositories](https://github.com/xIKLADIOUSx?tab=repositories)
