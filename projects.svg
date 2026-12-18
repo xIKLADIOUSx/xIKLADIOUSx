@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1166" height="684" viewBox="0 0 1166 684">
+<title>Selected projects in agentic AI, computer vision and demand planning</title>
+<style>
+@keyframes scan{0%,100%{transform:translateX(-102px)}50%{transform:translateX(102px)}}
+@keyframes move{to{stroke-dashoffset:-48}}
+@keyframes ping{50%{opacity:.25}}
+@media(prefers-reduced-motion:no-preference){
+.scan{animation:scan 5s ease-in-out infinite}.flow{animation:move 2s linear infinite}.lit{animation:ping 2.7s ease-in-out infinite}}
+</style>
+<defs>
+<pattern id="dot" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.3" fill="#919edc" opacity=".29"/></pattern>
+<linearGradient id="g0" ><stop offset="0.00" stop-color="#0c1226"/><stop offset="0.50" stop-color="#111832"/><stop offset="1.00" stop-color="#12343e"/></linearGradient>
+<linearGradient id="g1" ><stop offset="0.00" stop-color="#0c1226"/><stop offset="0.50" stop-color="#111832"/><stop offset="1.00" stop-color="#382335"/></linearGradient>
+<linearGradient id="g2" ><stop offset="0.00" stop-color="#0c1226"/><stop offset="0.50" stop-color="#111832"/><stop offset="1.00" stop-color="#24204a"/></linearGradient>
+</defs>
+<g transform="translate(0 0)">
+<rect width="1166" height="216" rx="18" fill="url(#g0)"/>
+<path fill="url(#dot)" d="M784 12h360v194h-360Z" />
+<text x="39" y="44" fill="#64eddb" font-size="20" font-family="monospace" font-weight="700" letter-spacing="2">01   /   PUBLIC REPOSITORY</text>
+<text x="37" y="97" fill="#fcf8f4" font-size="44" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="-1.5">Bavly Research Agent</text>
+<text x="39" y="142" fill="#d5def1" font-size="27" font-family="Arial, Helvetica, sans-serif" font-weight="400" letter-spacing="0">From a question to a report with numbered sources.</text>
+<text x="39" y="186" fill="#64eddb" font-size="23" font-family="Arial, Helvetica, sans-serif" font-weight="400" letter-spacing="0">LangGraph   /   FastAPI   /   Tavily   /   MCP</text>
+<g transform="translate(960 108)">
+<path fill="none" d="M-128 0C-54 0 -88 -55 -28 -55S40 0 94 0" stroke="#64eddb" stroke-width="3" opacity=".35"/>
+<path fill="none" d="M-128 0C-54 0 -88 -55 -28 -55S40 0 94 0" stroke="#64eddb" stroke-width="3" class="flow" stroke-dasharray="7 17"/>
+<circle cx="-28" cy="-55" r="16" fill="#102337" stroke="#64eddb" stroke-width="3"/>
+<circle cx="-28" cy="-55" r="6" fill="#64eddb" class="lit"/>
+<path fill="none" d="M-128 0C-54 0 -88 0 -28 0S40 0 94 0" stroke="#64eddb" stroke-width="3" opacity=".35"/>
+<path fill="none" d="M-128 0C-54 0 -88 0 -28 0S40 0 94 0" stroke="#64eddb" stroke-width="3" class="flow" stroke-dasharray="7 17"/>
+<circle cx="-28" cy="0" r="16" fill="#102337" stroke="#64eddb" stroke-width="3"/>
+<circle cx="-28" cy="0" r="6" fill="#64eddb" class="lit"/>
+<path fill="none" d="M-128 0C-54 0 -88 55 -28 55S40 0 94 0" stroke="#64eddb" stroke-width="3" opacity=".35"/>
+<path fill="none" d="M-128 0C-54 0 -88 55 -28 55S40 0 94 0" stroke="#64eddb" stroke-width="3" class="flow" stroke-dasharray="7 17"/>
+<circle cx="-28" cy="55" r="16" fill="#102337" stroke="#64eddb" stroke-width="3"/>
+<circle cx="-28" cy="55" r="6" fill="#64eddb" class="lit"/>
+<circle cx="-128" cy="0" r="21" fill="#12273a" stroke="#64eddb" stroke-width="3"/>
+<text x="-135" y="9" fill="#64eddb" font-size="25" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="0">?</text>
+<path fill="#122e3a" d="M92 -36h39l18 18v54H92Z" stroke="#64eddb" stroke-width="3"/>
+<path fill="none" d="M130 -36v19h19M103 -6h34m-34 12h34m-34 12h23" stroke="#64eddb" stroke-width="3" />
+</g></g>
+<g transform="translate(0 234)">
+<rect width="1166" height="216" rx="18" fill="url(#g1)"/>
+<path fill="url(#dot)" d="M784 12h360v194h-360Z" />
+<text x="39" y="44" fill="#ffa981" font-size="20" font-family="monospace" font-weight="700" letter-spacing="2">02   /   PROOF OF CONCEPT</text>
+<text x="37" y="97" fill="#fcf8f4" font-size="44" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="-1.5">GB Vision</text>
+<text x="39" y="142" fill="#d5def1" font-size="27" font-family="Arial, Helvetica, sans-serif" font-weight="400" letter-spacing="0">Tracking vehicles and service bay occupancy.</text>
+<text x="39" y="186" fill="#ffa981" font-size="23" font-family="Arial, Helvetica, sans-serif" font-weight="400" letter-spacing="0">OpenCV   /   Detection   /   ReID   /   OCR</text>
+<g transform="translate(960 108)">
+<path fill="none" d="M-147 -37v-29h29M147 -37v-29h-29M-147 37v29h29M147 37v29h-29" stroke="#ffa981" stroke-width="4" />
+<path fill="none" d="M-135 44H135" stroke="#955974" stroke-width="2" />
+<path fill="#f48774" d="M-113 24V-8l15-6 26-26h75q15 0 28 10l30 22 41 7 14 13v12h-10a24 24 0 0 0-48 0h-102a24 24 0 0 0-48 0Z" stroke="#ffa981" stroke-width="3"/>
+<path fill="#251d38" d="M-83 -10l18-23h26v23ZM-32 -33h35q12 0 23 9l19 14h-77Z" />
+<circle cx="-68" cy="24" r="18" fill="#141629" stroke="#ffa981" stroke-width="3"/>
+<circle cx="-68" cy="24" r="8" fill="#ffa981" />
+<circle cx="82" cy="24" r="18" fill="#141629" stroke="#ffa981" stroke-width="3"/>
+<circle cx="82" cy="24" r="8" fill="#ffa981" />
+<path fill="#fff1cc" d="M90 4h15l6 7H97Z" />
+<path fill="none" d="M0 -65V65" stroke="#ffe1bb" stroke-width="4" class="scan"/>
+</g></g>
+<g transform="translate(0 468)">
+<rect width="1166" height="216" rx="18" fill="url(#g2)"/>
+<path fill="url(#dot)" d="M784 12h360v194h-360Z" />
+<text x="39" y="44" fill="#bab0ff" font-size="20" font-family="monospace" font-weight="700" letter-spacing="2">03   /   PROTOTYPE</text>
+<text x="37" y="97" fill="#fcf8f4" font-size="44" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="-1.5">GB Demand Planning System</text>
+<text x="39" y="142" fill="#d5def1" font-size="27" font-family="Arial, Helvetica, sans-serif" font-weight="400" letter-spacing="0">Forecasting spare parts with irregular demand.</text>
+<text x="39" y="186" fill="#bab0ff" font-size="23" font-family="Arial, Helvetica, sans-serif" font-weight="400" letter-spacing="0">Time series   /   Machine learning   /   Backtesting</text>
+<g transform="translate(960 108)">
+<path fill="none" d="M-145 -56h290" stroke="#3c3a66" stroke-width="1.5" />
+<path fill="none" d="M-145 -18h290" stroke="#3c3a66" stroke-width="1.5" />
+<path fill="none" d="M-145 20h290" stroke="#3c3a66" stroke-width="1.5" />
+<path fill="none" d="M-145 58h290" stroke="#3c3a66" stroke-width="1.5" />
+<path fill="#514b87" d="M-144 33h11v25h-11Z" />
+<path fill="#514b87" d="M-126 16h11v42h-11Z" />
+<path fill="#514b87" d="M-108 46h11v12h-11Z" />
+<path fill="#514b87" d="M-90 43h11v15h-11Z" />
+<path fill="#514b87" d="M-72 -2h11v60h-11Z" />
+<path fill="#514b87" d="M-54 -21h11v79h-11Z" />
+<path fill="#514b87" d="M-36 37h11v21h-11Z" />
+<path fill="#514b87" d="M-18 30h11v28h-11Z" />
+<path fill="#514b87" d="M0 -35h11v93h-11Z" />
+<path fill="#514b87" d="M18 14h11v44h-11Z" />
+<path fill="#49417e" d="M25 -4L57 -58 92 -31 144 -80V-7L92 26 57 0Z" />
+<path fill="none" d="M-140 27l21-15 29 32 23-51 20-15 29 52 21-60 22 26" stroke="#bab0ff" stroke-width="4" />
+<path fill="none" d="M25 -4L57 -29 92 -4 144 -44" stroke="#bab0ff" stroke-width="4" stroke-dasharray="9 7" class="flow"/>
+<path fill="none" d="M25 -73V69" stroke="#fcf8f4" stroke-width="1.5" stroke-dasharray="5 6"/>
+<circle cx="25" cy="-4" r="6" fill="#fff" />
+<circle cx="144" cy="-44" r="8" fill="#bab0ff" class="lit"/>
+</g></g>
+</svg>
