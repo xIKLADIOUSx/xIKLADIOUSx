@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="304" viewBox="0 0 1200 304">
+<title>Bavly Ikladious · Applied AI · Cairo, Egypt</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#081426"/><stop offset="1" stop-color="#102c43"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#3271ff" stop-opacity="0"/><stop offset=".44" stop-color="#5196ff"/><stop offset="1" stop-color="#4ffad9"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.25" fill="#82caff" opacity=".24"/></pattern>
+<clipPath id="frame"><rect width="1200" height="304" rx="22"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="304" fill="url(#bg)"/>
+<rect x="638" width="562" height="304" fill="url(#dots)"/>
+<g stroke="url(#wave)" fill="none" stroke-width="1.65">
+<path opacity="0.97" d="M540 312 C700 310 718 -135 867 116 S1080 -37 1250 45"/>
+<path opacity="0.57" d="M540 309 C700 305 718 -125 867 119 S1080 -26 1250 49"/>
+<path opacity="0.57" d="M540 306 C700 300 718 -115 867 122 S1080 -15 1250 53"/>
+<path opacity="0.57" d="M540 303 C700 295 718 -105 867 125 S1080 -4 1250 57"/>
+<path opacity="0.57" d="M540 300 C700 290 718 -95 867 128 S1080 7 1250 61"/>
+<path opacity="0.57" d="M540 297 C700 285 718 -85 867 131 S1080 18 1250 65"/>
+<path opacity="0.97" d="M540 294 C700 280 718 -75 867 134 S1080 29 1250 69"/>
+<path opacity="0.57" d="M540 291 C700 275 718 -65 867 137 S1080 40 1250 73"/>
+<path opacity="0.57" d="M540 288 C700 270 718 -55 867 140 S1080 51 1250 77"/>
+<path opacity="0.57" d="M540 285 C700 265 718 -45 867 143 S1080 62 1250 81"/>
+<path opacity="0.57" d="M540 282 C700 260 718 -35 867 146 S1080 73 1250 85"/>
+<path opacity="0.57" d="M540 279 C700 255 718 -25 867 149 S1080 84 1250 89"/>
+<path opacity="0.97" d="M540 276 C700 250 718 -15 867 152 S1080 95 1250 93"/>
+<path opacity="0.57" d="M540 273 C700 245 718 -5 867 155 S1080 106 1250 97"/>
+<path opacity="0.57" d="M540 270 C700 240 718 5 867 158 S1080 117 1250 101"/>
+<path opacity="0.57" d="M540 267 C700 235 718 15 867 161 S1080 128 1250 105"/>
+<path opacity="0.57" d="M540 264 C700 230 718 25 867 164 S1080 139 1250 109"/>
+<path opacity="0.57" d="M540 261 C700 225 718 35 867 167 S1080 150 1250 113"/>
+<path opacity="0.97" d="M540 258 C700 220 718 45 867 170 S1080 161 1250 117"/>
+<path opacity="0.57" d="M540 255 C700 215 718 55 867 173 S1080 172 1250 121"/>
+<path opacity="0.57" d="M540 252 C700 210 718 65 867 176 S1080 183 1250 125"/>
+<path opacity="0.57" d="M540 249 C700 205 718 75 867 179 S1080 194 1250 129"/>
+<path opacity="0.57" d="M540 246 C700 200 718 85 867 182 S1080 205 1250 133"/>
+<path opacity="0.57" d="M540 243 C700 195 718 95 867 185 S1080 216 1250 137"/>
+<path opacity="0.97" d="M540 240 C700 190 718 105 867 188 S1080 227 1250 141"/>
+<path opacity="0.57" d="M540 237 C700 185 718 115 867 191 S1080 238 1250 145"/>
+<path opacity="0.57" d="M540 234 C700 180 718 125 867 194 S1080 249 1250 149"/>
+<path opacity="0.57" d="M540 231 C700 175 718 135 867 197 S1080 260 1250 153"/>
+<path opacity="0.57" d="M540 228 C700 170 718 145 867 200 S1080 271 1250 157"/>
+<path opacity="0.57" d="M540 225 C700 165 718 155 867 203 S1080 282 1250 161"/>
+<path opacity="0.97" d="M540 222 C700 160 718 165 867 206 S1080 293 1250 165"/>
+<path opacity="0.57" d="M540 219 C700 155 718 175 867 209 S1080 304 1250 169"/>
+<path opacity="0.57" d="M540 216 C700 150 718 185 867 212 S1080 315 1250 173"/>
+<path opacity="0.57" d="M540 213 C700 145 718 195 867 215 S1080 326 1250 177"/>
+<path opacity="0.57" d="M540 210 C700 140 718 205 867 218 S1080 337 1250 181"/>
+<path opacity="0.57" d="M540 207 C700 135 718 215 867 221 S1080 348 1250 185"/>
+<path opacity="0.97" d="M540 204 C700 130 718 225 867 224 S1080 359 1250 189"/>
+</g>
+<g font-family="monospace" font-size="22" letter-spacing="3" fill="#67efdb"><path d="M59 71h35" stroke="#67efdb" stroke-width="4"/><text x="110" y="79">APPLIED AI</text></g>
+<text x="54" y="177" font-family="Arial,Helvetica,sans-serif" font-size="78" font-weight="700" letter-spacing="-3" fill="#f6faff">Bavly Ikladious</text>
+<text x="60" y="240" font-family="Arial,Helvetica,sans-serif" font-size="28" fill="#bfd6ed">AI agents  ·  Computer vision  ·  Forecasting</text>
+</g></svg>
