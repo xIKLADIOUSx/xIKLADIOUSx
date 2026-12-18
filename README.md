@@ -1,16 +1,98 @@
-<img src="./header.svg" width="100%" alt="Bavly Ikladious — Applied AI, computer vision and forecasting">
+<img src="./cairo.svg" width="100%" alt="Bavly Joseph Ikladious, Cairo, Egypt. Agentic AI, computer vision and forecasting.">
 
-I started in **Oracle ERP** learning how spare parts move from purchase orders to the workshop. Now, as a **Data & AI Trainee at GB Corp**, I work on questions that come up along the way.
+<p align="center">
+  <a href="https://www.linkedin.com/in/bavly-ikladious/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/xIKLADIOUSx/bavly-research-agent"><strong>Research Agent ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/xIKLADIOUSx?tab=repositories"><strong>All repositories ↗</strong></a>
+</p>
 
-- **Forecasting** · How many parts should we stock when demand is sporadic?
-- **Computer vision** · How long did a vehicle wait before a service bay opened up?
+I'm **Bavly**, a Data & AI Trainee at **GB Corp’s AI Center of Excellence**. I spent a year working with Oracle ERP across purchasing, inventory and manufacturing. Now I build AI prototypes for the automotive industry.
 
-### [Bavly Research Agent ↗](https://github.com/xIKLADIOUSx/bavly-research-agent)
+**When a car arrives for service, will there be a free bay and the right parts?** That’s the question behind my computer vision and forecasting work.
 
-My Python app turns a question into a downloadable report with numbered sources. A supervisor splits the question into smaller tasks, researchers collect evidence, and a writer brings their findings together.
+## Selected projects
 
-**What happens when a search fails?** The app flags gaps, checks citation IDs against retrieved sources, and stops if no evidence remains.
+<img src="./projects.svg" width="100%" alt="Bavly Research Agent generates cited reports. GB Vision explores vehicle tracking and service bay occupancy. GB Demand Planning System forecasts irregular demand for spare parts.">
 
-`Python` `LangGraph` `FastAPI` `Streamlit` `Tavily` `MCP`
+**[Explore the Research Agent ↗](https://github.com/xIKLADIOUSx/bavly-research-agent)** &nbsp; · &nbsp; [Workflow](https://github.com/xIKLADIOUSx/bavly-research-agent/blob/main/src/workflow.py) &nbsp; · &nbsp; [Evaluation code](https://github.com/xIKLADIOUSx/bavly-research-agent/blob/main/evaluation/evaluate.py)
 
-[Connect on LinkedIn](https://www.linkedin.com/in/bavly-ikladious/) &nbsp; · &nbsp; [Explore my repositories](https://github.com/xIKLADIOUSx?tab=repositories)
+<details>
+<summary><b>01 &nbsp; Research Agent</b> &nbsp; · &nbsp; What happens when a search fails?</summary>
+
+A LangGraph supervisor splits a brief into up to three questions. Two research agents can work in parallel, retrieve sources and flag gaps for a follow-up search. The writer sees both summaries and original extracts.
+
+I check each citation ID against the retrieved sources. The app warns about partial failures and stops if no evidence remains. A valid citation ID alone doesn't establish whether the source supports the claim.
+
+</details>
+
+<details>
+<summary><b>02 &nbsp; GB Vision</b> &nbsp; · &nbsp; How long did a vehicle occupy a bay?</summary>
+
+I'm developing a computer vision proof of concept for live cameras and recorded video. The service center use case combines vehicle detection, tracking and plate recognition. The goal is to follow a visit from arrival to a service bay and measure how long the vehicle stays there.
+
+Other use cases include visitor flow in showrooms and protective equipment observations on factory floors.
+
+</details>
+
+<details>
+<summary><b>03 &nbsp; GB Demand Planning System</b> &nbsp; · &nbsp; What if a part rarely sells?</summary>
+
+A model that predicts zero every week can look good until a customer needs the part. I built a prototype that compares statistical, intermittent-demand and machine learning models across successive forecast dates.
+
+I use rolling-origin backtesting with WAPE, MAE and RMSE to compare errors. I also check bias to see whether a model repeatedly forecasts too much or too little.
+
+</details>
+
+## Tools I use
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,postgres,sklearn,opencv,django,docker,git&amp;theme=dark" alt="Python, PostgreSQL, scikit-learn, OpenCV, Django, Docker and Git">
+</p>
+
+| Area | Tools and methods |
+| --- | --- |
+| Data engineering | Python, SQL, pandas, NumPy, PostgreSQL, Microsoft Fabric |
+| Machine learning | scikit-learn, LightGBM, XGBoost, time series forecasting |
+| Computer vision | OpenCV, YOLO, RT-DETR, tracking, re-identification, OCR |
+| AI agents | LangChain, LangGraph, MCP, RAG fundamentals |
+| Applications | Django, Django REST Framework, FastAPI, Docker, Git |
+
+## From ERP to applied AI
+
+**Oct 2026 – Present** &nbsp; · &nbsp; **AI Trainee** at GB Corp’s AI Center of Excellence  
+I prototype forecasting and video analytics tools and explore how AI agents can support operational decisions.
+
+**Oct 2025 – Sep 2026** &nbsp; · &nbsp; **Oracle ERP Supply Chain Trainee** at GB Corp  
+I worked with Oracle EBS inventory, purchasing, work orders and maintenance. I also built a Power Automate workflow to track unanswered support emails.
+
+**Jun 2025** &nbsp; · &nbsp; **B.Sc. in Business Information Systems**  
+Canadian International College, Cairo
+
+<details>
+<summary><b>Certifications and professional training</b></summary>
+
+#### Certifications
+
+- Oracle — OCI 2025 Certified AI Foundations Associate
+- DataCamp — Data Engineer Associate
+- Sprints × Microsoft — AI & Machine Learning
+- CSCMP — Project Management for Supply Chain
+
+#### Training
+
+- NVIDIA — AI Infrastructure and Building Agentic AI Applications with LLMs
+- LangChain Academy — LangChain & LangGraph
+- ITI — Python Programming
+
+</details>
+
+<details>
+<summary><b>How to read the Cairo skyline</b></summary>
+
+The buildings along the Nile follow my GitHub contribution calendar as it appeared on December 18, 2026. Each building represents one week, with Sunday at the top and Saturday at the bottom. Brighter windows mark more active days. GitHub’s calendar below shows current activity.
+
+</details>
+
+---
+
+<p align="center"><b>Working on forecasting, AI agents or computer vision?</b><br><a href="https://www.linkedin.com/in/bavly-ikladious/">Let’s compare notes on LinkedIn ↗</a></p>
