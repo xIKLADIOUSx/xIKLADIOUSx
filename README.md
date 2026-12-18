@@ -1,4 +1,4 @@
-<a href="https://bavly-ikladious.umberfield5.chatgpt.site/"><img src="./ascii-gather.svg" width="100%" alt="Bavly Ikladious, Data and AI Trainee at GB Corp. ASCII particles gather into my portrait. Open my interactive portfolio."></a>
+<a href="https://bavly-ikladious.umberfield5.chatgpt.site/"><img src="https://raw.githubusercontent.com/xIKLADIOUSx/xIKLADIOUSx/97ae803899091ffc73c8064bcd5a2af4acaaec34/ascii-gather.svg" width="100%" alt="Bavly Ikladious, Data and AI Trainee at GB Corp. ASCII particles gather into my portrait. Open my interactive portfolio."></a>
 
 <p align="center">
   <a href="https://bavly-ikladious.umberfield5.chatgpt.site/"><strong>Interactive portfolio</strong></a> &nbsp; / &nbsp;
@@ -12,7 +12,7 @@ I’m **Bavly Joseph Ikladious**, a Data & AI Trainee at **GB Corp’s AI Center
 
 ## Selected projects
 
-<a href="https://bavly-ikladious.umberfield5.chatgpt.site/#work"><img src="./ascii-projects.svg" width="100%" alt="Try the interactive demos for Research Agent, GB Vision and Demand Planning."></a>
+<a href="https://bavly-ikladious.umberfield5.chatgpt.site/#work"><img src="https://raw.githubusercontent.com/xIKLADIOUSx/xIKLADIOUSx/97ae803899091ffc73c8064bcd5a2af4acaaec34/ascii-projects.svg" width="100%" alt="Try the interactive demos for Research Agent, GB Vision and Demand Planning."></a>
 
 **[Research Agent source code](https://github.com/xIKLADIOUSx/bavly-research-agent)** &nbsp; · &nbsp; [Workflow](https://github.com/xIKLADIOUSx/bavly-research-agent/blob/main/src/workflow.py) &nbsp; · &nbsp; [Evaluation](https://github.com/xIKLADIOUSx/bavly-research-agent/blob/main/evaluation/evaluate.py) &nbsp; · &nbsp; **[Try all three demos](https://bavly-ikladious.umberfield5.chatgpt.site/#work)**
 
