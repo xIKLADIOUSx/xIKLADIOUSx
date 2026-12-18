@@ -1,23 +1,23 @@
-<img src="./cairo.svg" width="100%" alt="Bavly Joseph Ikladious, Cairo, Egypt. Agentic AI, computer vision and forecasting.">
+<a href="https://bavly-ikladious.umberfield5.chatgpt.site/"><img src="./ascii-gather.svg" width="100%" alt="Bavly Ikladious, Data and AI Trainee at GB Corp. ASCII particles gather into my portrait. Open my interactive portfolio."></a>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/bavly-ikladious/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/xIKLADIOUSx/bavly-research-agent"><strong>Research Agent ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/xIKLADIOUSx?tab=repositories"><strong>All repositories ↗</strong></a>
+  <a href="https://bavly-ikladious.umberfield5.chatgpt.site/"><strong>Interactive portfolio</strong></a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/bavly-ikladious/"><strong>LinkedIn</strong></a> &nbsp; / &nbsp;
+  <a href="https://github.com/xIKLADIOUSx?tab=repositories"><strong>Repositories</strong></a>
 </p>
 
-I'm **Bavly**, a Data & AI Trainee at **GB Corp’s AI Center of Excellence**. I spent a year working with Oracle ERP across purchasing, inventory and manufacturing. Now I build AI prototypes for the automotive industry.
+**When a car arrives for service, will there be a free bay and the right parts?**
 
-**When a car arrives for service, will there be a free bay and the right parts?** That’s the question behind my computer vision and forecasting work.
+I’m **Bavly Joseph Ikladious**, a Data & AI Trainee at **GB Corp’s AI Center of Excellence** in Cairo. I spent a year working with Oracle ERP across purchasing, inventory and manufacturing. Now I build computer vision and forecasting prototypes to help automotive teams answer that question.
 
 ## Selected projects
 
-<img src="./projects.svg" width="100%" alt="Bavly Research Agent generates cited reports. GB Vision explores vehicle tracking and service bay occupancy. GB Demand Planning System forecasts irregular demand for spare parts.">
+<a href="https://bavly-ikladious.umberfield5.chatgpt.site/#work"><img src="./ascii-projects.svg" width="100%" alt="Try the interactive demos for Research Agent, GB Vision and Demand Planning."></a>
 
-**[Explore the Research Agent ↗](https://github.com/xIKLADIOUSx/bavly-research-agent)** &nbsp; · &nbsp; [Workflow](https://github.com/xIKLADIOUSx/bavly-research-agent/blob/main/src/workflow.py) &nbsp; · &nbsp; [Evaluation code](https://github.com/xIKLADIOUSx/bavly-research-agent/blob/main/evaluation/evaluate.py)
+**[Research Agent source code](https://github.com/xIKLADIOUSx/bavly-research-agent)** &nbsp; · &nbsp; [Workflow](https://github.com/xIKLADIOUSx/bavly-research-agent/blob/main/src/workflow.py) &nbsp; · &nbsp; [Evaluation](https://github.com/xIKLADIOUSx/bavly-research-agent/blob/main/evaluation/evaluate.py) &nbsp; · &nbsp; **[Try all three demos](https://bavly-ikladious.umberfield5.chatgpt.site/#work)**
 
 <details>
-<summary><b>01 &nbsp; Research Agent</b> &nbsp; · &nbsp; What happens when a search fails?</summary>
+<summary><b>Research Agent</b> &nbsp; · &nbsp; What happens when a search fails?</summary>
 
 A LangGraph supervisor splits a brief into up to three questions. Two research agents can work in parallel, retrieve sources and flag gaps for a follow-up search. The writer sees both summaries and original extracts.
 
@@ -26,7 +26,7 @@ I check each citation ID against the retrieved sources. The app warns about part
 </details>
 
 <details>
-<summary><b>02 &nbsp; GB Vision</b> &nbsp; · &nbsp; How long did a vehicle occupy a bay?</summary>
+<summary><b>GB Vision</b> &nbsp; · &nbsp; How long did a vehicle occupy a bay?</summary>
 
 I'm developing a computer vision proof of concept for live cameras and recorded video. The service center use case combines vehicle detection, tracking and plate recognition. The goal is to follow a visit from arrival to a service bay and measure how long the vehicle stays there.
 
@@ -35,7 +35,7 @@ Other use cases include visitor flow in showrooms and protective equipment obser
 </details>
 
 <details>
-<summary><b>03 &nbsp; GB Demand Planning System</b> &nbsp; · &nbsp; What if a part rarely sells?</summary>
+<summary><b>GB Demand Planning System</b> &nbsp; · &nbsp; What if a part rarely sells?</summary>
 
 A model that predicts zero every week can look good until a customer needs the part. I built a prototype that compares statistical, intermittent-demand and machine learning models across successive forecast dates.
 
@@ -87,7 +87,9 @@ Canadian International College, Cairo
 </details>
 
 <details>
-<summary><b>How to read the Cairo skyline</b></summary>
+<summary><b>My Cairo contribution skyline</b></summary>
+
+<img src="./cairo.svg" width="100%" alt="Bavly Joseph Ikladious, Cairo, Egypt. Agentic AI, computer vision and forecasting.">
 
 The buildings along the Nile follow my GitHub contribution calendar as it appeared on December 18, 2026. Each building represents one week, with Sunday at the top and Saturday at the bottom. Brighter windows mark more active days. GitHub’s calendar below shows current activity.
 
@@ -95,4 +97,4 @@ The buildings along the Nile follow my GitHub contribution calendar as it appear
 
 ---
 
-<p align="center"><b>Working on forecasting, AI agents or computer vision?</b><br><a href="https://www.linkedin.com/in/bavly-ikladious/">Let’s compare notes on LinkedIn ↗</a></p>
+<p align="center"><b>Working on forecasting, AI agents or computer vision?</b><br><a href="https://www.linkedin.com/in/bavly-ikladious/">Let’s compare notes on LinkedIn</a></p>
