@@ -6,9 +6,23 @@
   <a href="https://github.com/xIKLADIOUSx?tab=repositories"><strong>Repositories</strong></a>
 </p>
 
-**When a car arrives for service, will there be a free bay and the right parts?**
+I am a Data & AI Trainee at GB Corp, focused on developing enterprise AI solutions that bridge artificial intelligence, business operations, and decision intelligence.
 
-I’m **Bavly Joseph Ikladious**, a Data & AI Trainee at **GB Corp’s AI Center of Excellence** in Cairo. I spent a year working with Oracle ERP across purchasing, inventory and manufacturing. Now I build computer vision and forecasting prototypes to help automotive teams answer that question.
+My background in Business Information Systems and Oracle ERP Supply Chain provides me with a practical understanding of enterprise processes, enabling me to approach AI development from both technical and business perspectives.
+
+My current areas of focus include:
+• Machine Learning and Predictive Analytics
+• Agentic AI, Multi-Agent Systems, and MCP
+• Computer Vision and Video Intelligence
+• Demand Forecasting and Inventory Optimization
+• Large Language Models and Retrieval-Augmented Generation
+• Enterprise AI Architecture and Data Integration
+
+I am currently contributing to AI initiatives across the automotive industry, including intelligent demand planning, computer vision applications, and agentic AI architectures.
+
+I am particularly interested in building scalable, explainable, and business-driven AI systems that transform enterprise data into actionable intelligence.
+
+My goal is to grow as an AI Engineer capable of designing end-to-end intelligent systems that deliver measurable business value.
 
 ## Selected projects
 
